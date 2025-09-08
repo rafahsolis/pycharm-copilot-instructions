@@ -75,6 +75,7 @@ class VideoToAudioTestCase(TestCase):
 - Avoid abbreviations, generic, or ambiguous names.  
 - **Never** define functions inside other functions
 - Functions should be **short** and focused on a single task.
+- In Django **Never** use function based views, **always** use class based views.
 
 ### Variables
 - Use **snake_case**.  
